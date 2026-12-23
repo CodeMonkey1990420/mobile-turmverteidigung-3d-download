@@ -1,7 +1,8 @@
 # Mobile Turmverteidigung 3D – Download
 
-Koop-Tower-Defense aus der Ego-Sicht für 1–4 Spieler. Du bist Schrauber einer Werkstatt-Karawane: Bau fahrbare Türme,
-rüste sie mit Fundstücken aus, trag sie mitten in der Welle dorthin, wo es brennt, und kämpfe selbst mit.
+Koop-Tower-Defense aus der Ego-Sicht für 1–4 Spieler. Deine Türme sind lebendig: Waldläufer, Feuerkoch, Yeti,
+Giftfrosch und vier weitere Wächter stehen fest auf ihrem Platz und bewerfen alles, was vorbeiläuft. Schmück sie mit
+Fundstücken, trag sie mitten in der Welle dorthin, wo es brennt, und kämpfe selbst mit.
 
 ![Titelbild](titel.jpg)
 
@@ -27,13 +28,16 @@ Nur für Windows (64 Bit).
 
 Keine Portfreigabe nötig. Alle brauchen dieselbe Version. Im Heimnetz geht es auch direkt über die IP-Adresse.
 
+![Die acht Wächter](waechter.jpg)
+
 ![Kampf](kampf.jpg)
 
 ## Stand
 
-Version 1.1: 8 Türme mit Ausbau und je drei Plätzen für Teile, 5 Waffen, 9 Ausrüstungsstücke, Aufstiege mit Wahl aus drei
-Verbesserungen, 6 Karten mit 3 Bossen, 4 Schwierigkeiten, dauerhafte Werkstatt. Neu: 20 Musikrichtungen zur Wahl in den
-Einstellungen unter „Ton“, von Mittelalter und Klassik über Jazz, Blues und Rock bis Techno und Trance.
+Version 1.2: 8 Wächter mit Ausbau und je drei Plätzen für Schmuck, 5 Waffen, 9 Ausrüstungsstücke, Aufstiege mit Wahl aus
+drei Verbesserungen, 6 Karten mit 3 Bossen, 4 Schwierigkeiten, dauerhafte Werkstatt, 20 Musikrichtungen. Neu: Menschen und
+Tiere statt fahrbarer Türme, sichtbare Geschosse, neue Landschaften und Spielfiguren. Tastatur und Maus gehen wieder im Spiel.
 
-Türme, Gegner, Waffen und Karten sind eigene Entwürfe. Pflanzen, Felsen, Klänge und Musik: CC0. Schrift: SIL Open Font
-License. Steuerung und Quellen stehen in `README.md` und `QUELLEN.md` in der Zip-Datei.
+Regeln, Gegner, Waffen, Standplätze und Karten sind eigene Entwürfe. Figuren, Pflanzen, Gebäude, Klänge und Musik: CC0,
+zum Teil umgebaut. Schrift: SIL Open Font License. Steuerung und Quellen stehen in `README.md` und `QUELLEN.md` in der
+Zip-Datei.
