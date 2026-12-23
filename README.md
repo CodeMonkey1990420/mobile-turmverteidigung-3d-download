@@ -31,8 +31,9 @@ Keine Portfreigabe nötig. Alle brauchen dieselbe Version. Im Heimnetz geht es a
 
 ## Stand
 
-Version 1.0: 8 Türme mit Ausbau und je drei Plätzen für Teile, 5 Waffen, 9 Ausrüstungsstücke, Aufstiege mit Wahl aus drei
-Verbesserungen, 6 Karten mit 3 Bossen, 4 Schwierigkeiten, dauerhafte Werkstatt.
+Version 1.1: 8 Türme mit Ausbau und je drei Plätzen für Teile, 5 Waffen, 9 Ausrüstungsstücke, Aufstiege mit Wahl aus drei
+Verbesserungen, 6 Karten mit 3 Bossen, 4 Schwierigkeiten, dauerhafte Werkstatt. Neu: 20 Musikrichtungen zur Wahl in den
+Einstellungen unter „Ton“, von Mittelalter und Klassik über Jazz, Blues und Rock bis Techno und Trance.
 
 Türme, Gegner, Waffen und Karten sind eigene Entwürfe. Pflanzen, Felsen, Klänge und Musik: CC0. Schrift: SIL Open Font
 License. Steuerung und Quellen stehen in `README.md` und `QUELLEN.md` in der Zip-Datei.
