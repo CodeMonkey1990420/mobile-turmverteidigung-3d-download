@@ -28,6 +28,8 @@ Nur für Windows (64 Bit).
 
 Keine Portfreigabe nötig. Alle brauchen dieselbe Version. Im Heimnetz geht es auch direkt über die IP-Adresse.
 
+![Die zehn neuen Karten: Kirschblütenhain, Leuchtpilzwald, Nebelmoor, Geisterfriedhof, Zuckerland, Kristallschlucht, Dschungeltempel, Knochenwüste, Wolkeninsel und Rostfestung](karten.jpg)
+
 ![Wächter auf dem Weg: Schildritter und Piratenkapitän](waechter.jpg)
 
 ![Fähigkeitenbaum und Schmuck eines Wächters](faehigkeiten.jpg)
@@ -36,10 +38,10 @@ Keine Portfreigabe nötig. Alle brauchen dieselbe Version. Im Heimnetz geht es a
 
 ## Stand
 
-Version 1.3: 12 Wächter mit Ausbau, Fähigkeitenbaum und je drei Plätzen für Schmuck, 5 Waffen, 9 Ausrüstungsstücke, Aufstiege
-mit Wahl aus drei Verbesserungen, 6 Karten mit 3 Bossen, 4 Schwierigkeiten, dauerhafte Werkstatt, 20 Musikrichtungen. Neu:
-Wächter halten Gegner auf dem Weg auf und kämpfen beim Tragen weiter, die Kräuterfrau heilt, Fähigkeiten lassen sich jederzeit
-umsonst umverteilen, der Laden verkauft Schmuck für die Wächter, zwei gleiche Stücke verschmelzen zu einem besseren.
+Version 1.4: 16 Karten mit 3 Bossen, 12 Wächter mit Ausbau, Fähigkeitenbaum und je drei Plätzen für Schmuck, 5 Waffen,
+9 Ausrüstungsstücke, Aufstiege mit Wahl aus drei Verbesserungen, 4 Schwierigkeiten, dauerhafte Werkstatt, 20 Musikrichtungen.
+Neu: zehn Karten vom Kirschblütenhain bis zur Rostfestung, jede mit eigener Landschaft und 9 bis 12 Wellen. Sie öffnen sich
+nacheinander, die erste davon nach einem Sieg auf dem Feuerberg.
 
 Regeln, Gegner, Waffen, Standplätze und Karten sind eigene Entwürfe. Figuren, Pflanzen, Gebäude, Klänge und Musik: CC0,
 zum Teil umgebaut. Schrift: SIL Open Font License. Steuerung und Quellen stehen in `README.md` und `QUELLEN.md` in der
