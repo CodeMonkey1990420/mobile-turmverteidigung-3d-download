@@ -38,10 +38,11 @@ Keine Portfreigabe nötig. Alle brauchen dieselbe Version. Im Heimnetz geht es a
 
 ## Stand
 
-Version 1.5: 16 Karten mit 3 Bossen, 12 Wächter mit Ausbau, Fähigkeitenbaum und je drei Plätzen für Schmuck, 5 Waffen,
-9 Ausrüstungsstücke, Aufstiege mit Wahl aus drei Verbesserungen, 4 Schwierigkeiten, dauerhafte Werkstatt, 20 Musikrichtungen.
-Neu seit 1.4: zehn Karten vom Kirschblütenhain bis zur Rostfestung, jede mit eigener Landschaft und 9 bis 12 Wellen. Sie öffnen sich
-nacheinander, die erste davon nach einem Sieg auf dem Feuerberg. Mit 1.5 sind Korallenbucht und Feuerberg leichter.
+Version 1.6: 16 Karten mit 3 Bossen, 12 Wächter mit Ausbau, Fähigkeitenbaum und je drei Plätzen für Schmuck, 5 Waffen,
+9 Ausrüstungsstücke, Aufstiege mit Wahl aus drei Verbesserungen, 7 Schwierigkeiten, dauerhafte Werkstatt, Musik, die sich abwechselt,
+und 20 feste Musikrichtungen.
+Neu in 1.6: Jeder neue Wächter startet bei Level 0, drei höhere Schwierigkeitsgrade (Albtraum, Inferno, Weltuntergang), ein ruhigerer
+Klang beim Aufsteigen, gleiche Belohnungen für alle im Team und 13 neue Lieder.
 
 Regeln, Gegner, Waffen, Standplätze und Karten sind eigene Entwürfe. Figuren, Pflanzen, Gebäude, Klänge und Musik: CC0,
 zum Teil umgebaut. Schrift: SIL Open Font License. Steuerung und Quellen stehen in `README.md` und `QUELLEN.md` in der
