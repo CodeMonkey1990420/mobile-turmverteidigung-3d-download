@@ -38,10 +38,10 @@ Keine Portfreigabe nötig. Alle brauchen dieselbe Version. Im Heimnetz geht es a
 
 ## Stand
 
-Version 1.6: 16 Karten mit 3 Bossen, 12 Wächter mit Ausbau, Fähigkeitenbaum und je drei Plätzen für Schmuck, 5 Waffen,
+Version 1.7: 16 Karten mit 3 Bossen, 12 Wächter mit Ausbau, Fähigkeitenbaum und je drei Plätzen für Schmuck, 5 Waffen,
 9 Ausrüstungsstücke, Aufstiege mit Wahl aus drei Verbesserungen, 7 Schwierigkeiten, dauerhafte Werkstatt, Musik, die sich abwechselt,
 und 20 feste Musikrichtungen.
-Neu in 1.6: Jeder neue Wächter startet bei Level 0, drei höhere Schwierigkeitsgrade (Albtraum, Inferno, Weltuntergang), ein ruhigerer
+Neu in 1.7: Der Sieg klingt sanft statt nach lauter Fanfare. Neu in 1.6: Jeder neue Wächter startet bei Level 0, drei höhere Schwierigkeitsgrade (Albtraum, Inferno, Weltuntergang), ein ruhigerer
 Klang beim Aufsteigen, gleiche Belohnungen für alle im Team und 13 neue Lieder.
 
 Regeln, Gegner, Waffen, Standplätze und Karten sind eigene Entwürfe. Figuren, Pflanzen, Gebäude, Klänge und Musik: CC0,
